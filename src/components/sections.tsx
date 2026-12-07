@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { Download } from 'lucide-react';
 import { Reveal, Magnetic, useMouseParallax } from './interactions';
 
 /* ============================================================
@@ -475,6 +476,16 @@ export function Contacto() {
                   </button>
                 </Magnetic>
               </form>
+            </Reveal>
+            <Reveal>
+              <a
+                href="/AZUR-documentacion-sitio.pdf"
+                download="AZUR-documentacion-sitio.pdf"
+                className="group mt-6 inline-flex items-center gap-3 rounded-full border border-azur-700 px-7 py-3 font-mono text-[11px] uppercase tracking-[0.25em] text-azur-300 hover:border-azur-400 hover:text-azur-50 transition-colors duration-500"
+              >
+                <Download className="h-3.5 w-3.5 transition-transform duration-500 group-hover:translate-y-0.5" />
+                Documentación (PDF)
+              </a>
             </Reveal>
           </div>
         </div>
